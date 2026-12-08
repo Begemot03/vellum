@@ -1,0 +1,19 @@
+[package]
+name = "vellum"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+eframe = { version = "0.31.1", default-features = false, features = ["default_fonts", "glow", "x11"] }
+image = { version = "0.25.10", default-features = false, features = ["png", "jpeg"] }
+rfd = "0.15.4"
+anyhow = "1"
+serde_json = "1"
+tempfile = "3"
+arboard = "3.7"
+ab_glyph = "0.2"
+epaint_default_fonts = "0.31.1"
+
+[profile.release]
+strip = true
+opt-level = 2
